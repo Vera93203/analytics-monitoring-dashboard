@@ -1,0 +1,6 @@
+{
+  "name": "Analytics & Monitoring Dashboard",
+  "description": "A high-performance, real-time web analytics platform with event ingestion, session funnels, browser tracking, and user explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
